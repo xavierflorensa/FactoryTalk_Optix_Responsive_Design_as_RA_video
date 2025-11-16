@@ -1,0 +1,44 @@
+Project:
+ Name: FactoryTalk_Optix_Responsive_Design_as_RA_video
+ GUID: 7b717976645d94b93a901049053208da
+ ProjectNamespaceIndex: 7
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.6
+ CoreVersion: 4.2
+ Dependencies:
+  2:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 5.0
+  3:
+   Uri: 'urn:FTOptix:UI'
+   Module: FTOptix.UI
+   Version: 18.1
+  4:
+   Uri: 'urn:FTOptix:Retentivity'
+   Module: FTOptix.Retentivity
+   Version: 1.0
+  5:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 7.1
+  6:
+   Uri: 'urn:FTOptix:NativeUI'
+   Module: FTOptix.NativeUI
+   Version: 3.1
+ Statistics:
+  TotalNodeCount: 198
+  Objects: 84
+  ObjectTypes: 3
+  Variables: 111
+  VariableTypes: 0
+  DataTypes: 0
+  Methods: 0
+  References: 2
+  ReferenceTypes: 0
+  Files: 23
+ Nodes:
+ - File: Nodes/FactoryTalk_Optix_Responsive_Design_as_RA_video.yaml
